@@ -17,7 +17,7 @@
 
 I don't do "post and pray" marketing. I build complete growth engines — from sharp brand positioning and SWOT/TOWS strategy to unit-economics modeling, high-converting Meta/Google/TikTok ad systems, SEO, and scroll-stopping creative direction.
 
-- **Currently:** Digital Marketing & Website Specialist at **Ekobom Group** — owning website performance, traffic analytics, SEO, social media ecosystems, Meta ad campaigns, influencer marketing briefs, and product catalogs.
+- **Currently:** Head of Marketing Department at **Carlink** — owning leadership of team, managing digital presence, creating social media strategies, optimizing website performance, building brand strategy, traffic analytics, SEO, social media ecosystems, Meta ad campaigns, influencer marketing briefs, and product catalogs.
 - **Personal Brand:** Creator of **[fatya digital diary](https://fatyadigitaldiary.com)** — breaking down marketing psychology, brand case studies, editorial aesthetics, and unapologetically sharp industry takes.
 - **Philosophy:** Great creative without unit economics is art; great analytics without brand taste is forgettable. I run both.
 
